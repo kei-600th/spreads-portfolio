@@ -4,7 +4,7 @@
  
 | トップ | 書籍詳細 |
 |:---:|:---:|
-| <img src="docs/images/top.png" width="250"> | <img src="docs/images/bookdetail.png" width="250"> |
+| <img src="docs/images/top.png" width="250"> | <img src="docs/images/bookDetail.png" width="250"> |
  
 > ※ 本体のリポジトリは、実際に利用者がいる運用中のサービスのため非公開にしています。
 > 実コードの閲覧をご希望の場合は、閲覧権限を付与しますのでお知らせください。
